@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-const SUPABASE_URL = "https://supabase.co";
+const SUPABASE_URL = "https:/ufjelpmifkbygpdraltg.supabase.co";
 const SUPABASE_KEY = "sb_publishable_YRWc9zw8svUmEImQ5jHBWg_uHPNquFZ";
 const ADMIN_PIN = "2026";
 
